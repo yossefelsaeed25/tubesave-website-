@@ -1,0 +1,20 @@
+{
+  "name": "my-pyhtml-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "inter.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "ytdl-core": "^4.11.5"
+  }
+}

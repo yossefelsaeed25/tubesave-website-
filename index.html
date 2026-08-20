@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TubeSave</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="topbar">
+            <div class="brand" aria-label="TubeSave home">
+                <div class="brand-icon" aria-hidden="true">
+                    <svg viewBox="0 0 64 64" role="img" aria-label="TubeSave logo">
+                        <rect x="8" y="8" width="48" height="48" rx="12" fill="#f84545"></rect>
+                        <path d="M22 20.5 L22 43.5 L42 32 L22 20.5 Z" fill="#fff"></path>
+                        <path d="M28 16 L30 24 L24 21 L28 16 Z" fill="#fff" opacity="0.75"></path>
+                    </svg>
+                </div>
+                <span class="brand-name">TubeSave</span>
+            </div>
+
+            <nav class="nav" aria-label="Main navigation">
+                <a href="#" class="active">Home</a>
+                <a href="#">History</a>
+                <a href="#">About</a>
+            </nav>
+        </header>
+
+        <main class="hero">
+            <h1>Video <span>Downloader</span></h1>
+            <p>Paste a supported video URL below and save it directly to your Desktop.</p>
+
+            <div class="download-box">
+                <div class="input-wrap">
+                    <span class="paste-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M9.5 17.5h5a3 3 0 0 0 3-3v-1.2a2.8 2.8 0 0 0-.82-1.98l-1.76-1.76A2.8 2.8 0 0 0 13.1 9h-1.2a3 3 0 0 0-3 3v5.5a3 3 0 0 0 3 3Zm0 0v-5.5a3 3 0 0 1 3-3h1.2a2.8 2.8 0 0 1 2 1.01l1.76 1.76a2.8 2.8 0 0 1 .82 1.98v1.2a3 3 0 0 1-3 3h-5a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3h1.5m0 0V7a2 2 0 0 1 2-2h2.5a2 2 0 0 1 2 2v2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </span>
+                    <input id="video-url" type="url" placeholder="Paste a supported video URL here..." aria-label="Video download link input">
+                </div>
+                <button id="download-btn" type="button">Download</button>
+            </div>
+
+            <div class="example-text">Example: https://example.com/video.mp4</div>
+            <div id="download-status" class="status" role="status" aria-live="polite">Only download URLs you own or have permission to save.</div>
+
+            <div class="scene" aria-hidden="true">
+                <div class="mockup-frame">
+                    <div class="browser-header">
+                        <span class="traffic">
+                            <i></i><i></i><i></i>
+                        </span>
+                        <div class="browser-title">YouTube</div>
+                    </div>
+                    <div class="video-area">
+                        <div class="video-box">
+                            <div class="play-button">
+                                <svg viewBox="0 0 64 64"><path d="M22 18.5v27l20-13.5L22 18.5Z" fill="#fff"/></svg>
+                            </div>
+                        </div>
+                        <div class="mini-tiles">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cloud cloud-left">
+                    <span></span>
+                </div>
+
+                <div class="floating-download floating-left">
+                    <svg viewBox="0 0 64 64"><path d="M20 42h24v6H20zm11-30v20h2V12l7 7 2-2-10-10-10 10 2 2 7-7z" fill="#fff"/></svg>
+                </div>
+
+                <div class="floating-download floating-right">
+                    <svg viewBox="0 0 64 64"><path d="M20 42h24v6H20zm11-30v20h2V12l7 7 2-2-10-10-10 10 2 2 7-7z" fill="#fff"/></svg>
+                </div>
+
+                <div class="laptop-wrap">
+                    <div class="laptop-screen"></div>
+                    <div class="laptop-base"></div>
+                </div>
+            </div>
+        </main>
+
+        <footer>© 2024 TubeSave. All rights reserved.</footer>
+    </div>
+    <script src="inter.js"></script>
+</body>
+</html>
